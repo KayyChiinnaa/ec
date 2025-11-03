@@ -1,0 +1,181 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context="xipplg1.fardhan.MainActivity" >
+
+    <!-- ImageView di atas -->
+
+
+    <!-- EditText NIS -->
+
+
+    <!-- EditText Nama -->
+
+
+    <!-- RadioButton Jenis Kelamin -->
+
+
+    <!-- CheckBox Keahlian -->
+
+
+    <!-- Spinner Jurusan -->
+
+
+    <!-- Tombol PROSES -->
+
+
+    <!-- TextView HASIL -->
+
+    <EditText
+        android:id="@+id/txtnis"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:ems="10"
+        android:text="Nis" >
+
+        <requestFocus />
+    </EditText>
+
+    <EditText
+        android:id="@+id/txtnama"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/txtnis"
+        android:layout_below="@+id/txtnis"
+        android:ems="10"
+        android:text="Nama" />
+
+    <RadioGroup
+        android:id="@+id/radioGroup1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/txtnama"
+        android:layout_below="@+id/txtnama" >
+
+        <RadioButton
+            android:id="@+id/rbperempuan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Perempuan" />
+
+        <RadioButton
+            android:id="@+id/rblaki"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Laki" />
+
+    </RadioGroup>
+
+    <CheckBox
+        android:id="@+id/cbit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/radioGroup1"
+        android:layout_below="@+id/radioGroup1"
+        android:text="IT" />
+
+    <CheckBox
+        android:id="@+id/cbadmin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/cbit"
+        android:layout_below="@+id/cbit"
+        android:text="Admin" />
+
+    <CheckBox
+        android:id="@+id/cbpro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/cbweb"
+        android:layout_centerHorizontal="true"
+        android:text="Pro" />
+
+    <CheckBox
+        android:id="@+id/cbweb"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/cbadmin"
+        android:layout_alignBottom="@+id/cbadmin"
+        android:layout_alignLeft="@+id/cbpro"
+        android:text="Web" />
+
+    <Spinner
+        android:id="@+id/spjurusan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignRight="@+id/radioGroup1"
+        android:layout_below="@+id/cbadmin" />
+
+    <TextView
+        android:id="@+id/lbhasil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/btnproses"
+        android:layout_below="@+id/btnproses"
+        android:text="hasil" />
+
+    <Button
+        android:id="@+id/btnproses"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/spjurusan"
+        android:layout_toRightOf="@+id/cbweb"
+        android:text="Button" />
+
+    <Button
+        android:id="@+id/btnhome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/spjurusan"
+        android:layout_below="@+id/lbhasil"
+        android:text="Home" />
+
+    <Button
+        android:id="@+id/person"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/btnhome"
+        android:layout_alignBottom="@+id/btnhome"
+        android:layout_toRightOf="@+id/btnhome"
+        android:text="Person" />
+
+    <Button
+        android:id="@+id/btnTambah"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/person"
+        android:layout_alignBottom="@+id/person"
+        android:layout_toRightOf="@+id/person"
+        android:text="Tambah" />
+
+    <Button
+        android:id="@+id/btnTampil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/btnhome"
+        android:layout_below="@+id/btnhome"
+        android:text="tampil" />
+
+    <Button
+        android:id="@+id/btnUbah"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/person"
+        android:layout_toRightOf="@+id/btnTampil"
+        android:text="ubah" />
+
+    <Button
+        android:id="@+id/btnhapus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/btnUbah"
+        android:layout_alignBottom="@+id/btnUbah"
+        android:layout_toRightOf="@+id/person"
+        android:text="hapus" />
+
+</RelativeLayout>
